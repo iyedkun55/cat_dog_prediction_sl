@@ -166,9 +166,7 @@ The training script reports classification accuracy after training. Results can 
 
 ## 👨‍💻 Author
 
-**Mohamed Anes Chebbi**
-
-[GitHub](https://github.com/aneschebbi6-star)
+**IYED MLIK**
 
 ---
 
